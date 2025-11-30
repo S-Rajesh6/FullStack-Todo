@@ -1,0 +1,10 @@
+#secret
+.env
+#app.js
+.app
+#index
+.index
+#paackage-l.json
+.package-lock
+#package
+.package
